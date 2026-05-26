@@ -31,6 +31,41 @@ aside {
   color: hsl(43, 100%, 68%);
 }
 
+.nav__link {
+  position: relative;
+}
+
+.nav__tooltip {
+  position: absolute;
+  left: 130%;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: hsl(43, 100%, 68%);
+  color: #000;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 4px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.nav__tooltip::before {
+  content: '';
+  position: absolute;
+  right: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 5px solid transparent;
+  border-right-color: hsl(43, 100%, 68%);
+}
+
+.nav__link:hover .nav__tooltip {
+  opacity: 1;
+}
+
 .footer__button {
   background-color: transparent;
 }

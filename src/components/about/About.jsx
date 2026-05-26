@@ -20,18 +20,17 @@ const About = () => {
                 <div className="about__data grid">
                     <div className="about__info">
                         <p className="about__description">
-                            Hello! I'm Greg, and I'm based in Johannesburg, South Africa. I studied at Varisty College Sandton, where I completed my diploma in Software Development.<br /><br />
-                            Fastforward to today, and I can honestly say it's been a beautiful journery and I hope to grow even further as Software Engineer. My current focus these days
-                            is on expanidng my portfolio by building more projects that I can add on here, as well as being a great team player at my current role.<br /><br />
+                            Hello! I’m Yash, a Software Engineer based in India. I completed my B.Tech in Computer Science from Gandhi Institute of Engineering and Technology, Gunupur in 2025.<br /><br />
+                            I currently work at engineersmind on Revi — a B2B SaaS CRM platform — where I build production-grade backend systems. I’ve shipped features like a multi-step email campaign scheduling engine, audit trail system, and campaign condition engine, all in Node.js and TypeScript.<br /><br />
                             Here are a few technologies I’ve been working with recently:
                         </p>
                         <ul className="about__list">
-                            <li>JavaScript (ES6+)</li>
                             <li>TypeScript</li>
+                            <li>Node.js / Express.js</li>
                             <li>React</li>
-                            <li>Node.js</li>
-                            <li>Postgres SQL</li>
-                            <li>NestJS</li>
+                            <li>PostgreSQL / Prisma ORM</li>
+                            <li>SendGrid API</li>
+                            <li>REST APIs</li>
                         </ul>
                         <button className="btn" onClick={downloadResume}>Donwload CV</button>
                     </div>

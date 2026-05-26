@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import "./Sidebar.css";
-import Logo from "../../assets/logo.svg";
-import LightLogo from "../../assets/light-logo.svg";
+import Logo from "../../assets/ky-logo.svg";
+import LightLogo from "../../assets/ky-logo.svg";
 
 import {
     RiHome2Line,
@@ -33,42 +33,42 @@ const Sidebar = (props) => {
                             <li className="nav__item">
                                 <a href="#home" className="nav__link">
                                     <RiHome2Line />
+                                    <span className="nav__tooltip">Home</span>
                                 </a>
                             </li>
 
                             <li className="nav__item">
                                 <a href="#about" className="nav__link">
                                     <RiUser3Line />
+                                    <span className="nav__tooltip">About</span>
                                 </a>
                             </li>
 
                             <li className="nav__item">
                                 <a href="#services" className="nav__link">
                                     <RiFileList3Line />
+                                    <span className="nav__tooltip">Services</span>
                                 </a>
                             </li>
 
                             <li className="nav__item">
                                 <a href="#resume" className="nav__link">
                                     <RiBriefcase2Line />
+                                    <span className="nav__tooltip">Experience</span>
                                 </a>
                             </li>
 
                             <li className="nav__item">
                                 <a href="#portfolio" className="nav__link">
                                     <RiStackLine />
-                                </a>
-                            </li>
-
-                            <li className="nav__item">
-                                <a href="#blog" className="nav__link">
-                                    <RiDraftLine />
+                                    <span className="nav__tooltip">Projects</span>
                                 </a>
                             </li>
 
                             <li className="nav__item">
                                 <a href="#contact" className="nav__link">
                                     <RiChat3Line />
+                                    <span className="nav__tooltip">Contact</span>
                                 </a>
                             </li>
                         </ul>

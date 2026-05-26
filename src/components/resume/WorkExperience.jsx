@@ -1,64 +1,26 @@
 const WorkExperience = [
     {
         id: 1,
-        title: "Software Engineer",
-        company: "Kurtosys",
-        yearsActive: "January 2022 - Present",
+        title: "Associate Software Engineer",
+        company: "engineersmind",
+        yearsActive: "January 2026 - Present",
         information: [
-            "Write modern, performant, maintainable code for a diverse array of internal projects",
-            "Communicate with multi-disciplinary teams of engineers, team leads, and QA Engineers on a daily basis",
+            "Designed and built a multi-step email campaign scheduling engine using Node.js, TypeScript, and SendGrid API — supports automated email sequences triggered by campaign enrollment and contact group membership.",
+            "Built a cron-based processing pipeline (every 5 min) that evaluates schedule eligibility, sends emails, and tracks full delivery lifecycle from PENDING to ACCEPTED to DELIVERED, BOUNCED, or DEFERRED.",
+            "Extended email campaigns to contact groups by implementing group membership validation and dynamic enqueue/cancel logic without breaking existing customer campaign flow.",
+            "Built an entry and exit condition engine for campaign states — supports rule-based automatic customer enrollment and removal based on configurable triggers.",
+            "Built an admin-facing audit trail system tracking all campaign-level actions with full actor attribution (who changed what and when).",
+            "Built admin-facing product configuration UI in React and TypeScript with controlled form components, API integration, and full error/loading state handling.",
         ],
     },
     {
         id: 2,
-        title: "Junior Software Developer",
-        company: "Entrostat",
-        yearsActive: "May 2017 - December 2021",
+        title: "Trainee Software Engineer",
+        company: "engineersmind",
+        yearsActive: "June 2025 - December 2025",
         information: [
-            "Improved and optimized the company's website for a seamless customer experience",
-            "Created, communicated, and managed project plans & project timelines",
-            "Worked to continually meet the expectation of our clients",
-        ],
-    },
-    {
-        id: 3,
-        title: "Junior Software Developer",
-        company: "Empire State",
-        yearsActive: "Feburary 2016 - April 2017",
-        information: [
-            "Planned, developed, tested, deployed, and maintained web applications and mobile applications",
-            "Worked well independently and on a team to solve problems."
-        ],
-    },
-    {
-        id: 4,
-        title: "Software Development Intern",
-        company: "The Digital Academy",
-        yearsActive: "Novembe 2015 - January 2016",
-        information: [
-            "Served as a dedicated and supportive Intern in a fast-paced environment",
-            "Worked to solve complex problems using the latest in Mobile and Web Technologies.",
-        ],
-    },
-    {
-        id: 5,
-        title: "IT Support Assistant",
-        company: "Varsity College",
-        yearsActive: "February 2015 - May 2015",
-        information: [
-            "Worked to support the senior support staff with day-to-day tasks.",
-            "Assisted with the evaluation and troubleshooting of hardware and software issues.",
-            "Maintaining computer Inventory & surplus equipment."
-        ],
-    },
-    {
-        id: 6,
-        title: "Student Ambassador",
-        company: "Varsity College",
-        yearsActive: "December 2014 - February 2015",
-        information: [
-            "Monitored registration for all prospective student",
-            "Assisted parents and prospective student with necessary registration details",
+            "Led end-to-end implementation of account onboarding features including multi-step setup flows, account configuration APIs, and seed data logic for new account provisioning.",
+            "Refactored legacy onboarding service layer — improved code structure, eliminated redundant database calls, and aligned with existing service patterns for maintainability.",
         ],
     },
 ];

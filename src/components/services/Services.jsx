@@ -8,23 +8,23 @@ const data = [
     {
         id: 1,
         image: Image1,
-        title: "Responsive design",
+        title: "Backend Development",
         description:
-            "Ensuring that the website/mobile app is responsive across all platforms",
+            "Building production-grade REST APIs, cron-based scheduling systems, and service layers using Node.js, TypeScript, and Express.js",
     },
     {
         id: 2,
         image: Image2,
-        title: "Web Development",
+        title: "Database Design",
         description:
-            "Ensuring that that a website meets the correct standards, and also ensuring it's well maintained",
+            "Designing efficient schemas, writing optimized queries, and managing migrations using PostgreSQL and Prisma ORM",
     },
     {
         id: 3,
         image: Image3,
-        title: "Mobile Development",
+        title: "Frontend Development",
         description:
-            "Ensuring that a mobile app meets the correct standards, and also ensuring it's well maintained",
+            "Building responsive and interactive UIs using React and TypeScript with clean component architecture and API integration",
     },
 ];
 
