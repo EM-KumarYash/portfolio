@@ -2,11 +2,13 @@
   <br>
   <img src="./src/assets/ky-logo.svg" alt="YashKumar" width="200">
   <br>
-  Yash Kumar's Portfolio
+  Kumar Yash — Portfolio
   <br>
 </h1>
 
-<h4 align="center">A personal portfolio website built with <a href="https://reactjs.org" target="_blank">React</a>.</h4>
+<h4 align="center">
+  Live at <a href="https://kumaryash.vercel.app" target="_blank">kumaryash.vercel.app</a>
+</h4>
 
 <br>
 
@@ -14,29 +16,31 @@
 
 ## About
 
-Hi, I'm Yash Kumar — a Software Engineer based in India. I work at engineersmind on Revi, a B2B SaaS CRM platform, building production-grade backend systems in Node.js and TypeScript.
+Associate Software Engineer at engineersmind, building production-grade backend systems on Revi — a B2B SaaS CRM platform — using Node.js, TypeScript, PostgreSQL and React.
+
+## Features
+
+- GSAP scroll animations & 3D keyboard tech stack
+- Interactive particle network + aurora background
+- Animated preloader, cursor glow, floating badges
+- EmailJS contact form
+- Fully responsive
 
 ## Tech Stack
 
-- React
-- Node.js / TypeScript
-- PostgreSQL / Prisma ORM
-- Framer Motion
-- EmailJS
+- React · Node.js · TypeScript · PostgreSQL · Prisma ORM
+- GSAP · Framer Motion · EmailJS
 
-## How To Use
+## Run Locally
 
 ```bash
-# Clone this repository
-$ git clone https://github.com/EM-KumarYash/portfolio
-
-# Go into the repository
-$ cd portfolio
-
-# Install dependencies
-$ npm install
-
-# Run the app
-$ npm start
+git clone https://github.com/EM-KumarYash/portfolio
+cd portfolio
+npm install
+cp .env.example .env   # fill in your EmailJS keys
+npm start
 ```
 
+## License
+
+MIT
