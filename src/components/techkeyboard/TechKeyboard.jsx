@@ -1,15 +1,15 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef } from 'react';
 import './TechKeyboard.css';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import {
     SiTypescript, SiNodedotjs, SiReact, SiExpress,
     SiPostgresql, SiPrisma, SiGit, SiJavascript,
-    SiHtml5, SiCss3, SiPython, SiRedux, SiMysql,
+    SiPython, SiRedux, SiMysql,
 } from 'react-icons/si';
 import {
     RiCodeSSlashLine, RiMailSendLine,
-    RiShieldCheckLine, RiTimerLine, RiLockPasswordLine, RiFileCodeLine,
+    RiShieldCheckLine, RiTimerLine, RiLockPasswordLine,
 } from 'react-icons/ri';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -45,7 +45,6 @@ const TechKeyboard = () => {
     const sectionRef  = useRef();
     const keyboardRef = useRef();
     const keysRef     = useRef([]);
-    const [hovered, setHovered] = useState(null);
 
     useEffect(() => {
         const kb   = keyboardRef.current;
@@ -104,8 +103,6 @@ const TechKeyboard = () => {
                                         ref={el => keysRef.current[globalIdx] = el}
                                         className="techkb__key"
                                         style={{ '--kc': key.color, '--ks': key.shadow }}
-                                        onMouseEnter={() => setHovered(globalIdx)}
-                                        onMouseLeave={() => setHovered(null)}
                                         onMouseDown={handleKeyPress}
                                     >
                                         <div className="techkb__key-face">
