@@ -86,12 +86,26 @@ aside {
   width: 40px;
   background-color: var(--body-color);
   border: 2px solid var(--border-color);
-  display: flex;
+  display: none;
   justify-content: center;
   align-items: center;
-  z-index: 1;
+  z-index: 100;
   transition: 0.3s;
   font-size: 1rem;
+  border-radius: 8px;
+}
+
+.nav__overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 10;
+  backdrop-filter: blur(2px);
+}
+
+.nav__overlay--visible {
+  display: block;
 }
 
 [data-theme="dark"] .nav__toggle {
@@ -108,7 +122,7 @@ aside {
   }
 
   .nav__toggle {
-    display: flex;
+    display: flex;  /* only visible on mobile */
   }
 
   .nav__toggle-open {

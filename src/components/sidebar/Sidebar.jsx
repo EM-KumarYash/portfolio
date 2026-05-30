@@ -8,9 +8,8 @@ import {
     RiUser3Line,
     RiBriefcase2Line,
     RiStackLine,
-    RiDraftLine,
     RiChat3Line,
-    RiFileList3Line,
+    RiKeyboardLine,
     RiMoonLine,
     RiSunLine,
     RiMenu2Line,
@@ -22,6 +21,12 @@ const Sidebar = (props) => {
 
     return (
         <>
+            {/* Overlay — closes menu when tapped outside on mobile */}
+            <div
+                className={toggle ? 'nav__overlay nav__overlay--visible' : 'nav__overlay'}
+                onClick={() => showMenu(false)}
+            />
+
             <aside className={toggle ? 'aside show-menu' : 'aside'}>
                 <a href="#home" className="nav__logo">
                     <img src={props.theme === 'light' ? LightLogo : Logo} alt="logo" />
@@ -30,47 +35,21 @@ const Sidebar = (props) => {
                 <nav className="nav">
                     <div className="nav__menu">
                         <ul className="nav__list">
-                            <li className="nav__item">
-                                <a href="#home" className="nav__link">
-                                    <RiHome2Line />
-                                    <span className="nav__tooltip">Home</span>
-                                </a>
-                            </li>
-
-                            <li className="nav__item">
-                                <a href="#about" className="nav__link">
-                                    <RiUser3Line />
-                                    <span className="nav__tooltip">About</span>
-                                </a>
-                            </li>
-
-                            <li className="nav__item">
-                                <a href="#services" className="nav__link">
-                                    <RiFileList3Line />
-                                    <span className="nav__tooltip">Services</span>
-                                </a>
-                            </li>
-
-                            <li className="nav__item">
-                                <a href="#resume" className="nav__link">
-                                    <RiBriefcase2Line />
-                                    <span className="nav__tooltip">Experience</span>
-                                </a>
-                            </li>
-
-                            <li className="nav__item">
-                                <a href="#portfolio" className="nav__link">
-                                    <RiStackLine />
-                                    <span className="nav__tooltip">Projects</span>
-                                </a>
-                            </li>
-
-                            <li className="nav__item">
-                                <a href="#contact" className="nav__link">
-                                    <RiChat3Line />
-                                    <span className="nav__tooltip">Contact</span>
-                                </a>
-                            </li>
+                            {[
+                                { href: '#home',      Icon: RiHome2Line,     label: 'Home' },
+                                { href: '#about',     Icon: RiUser3Line,     label: 'About' },
+                                { href: '#skills',    Icon: RiKeyboardLine,  label: 'Tech Stack' },
+                                { href: '#resume',    Icon: RiBriefcase2Line,label: 'Experience' },
+                                { href: '#portfolio', Icon: RiStackLine,     label: 'Projects' },
+                                { href: '#contact',   Icon: RiChat3Line,     label: 'Contact' },
+                            ].map(({ href, Icon, label }) => (
+                                <li className="nav__item" key={label}>
+                                    <a href={href} className="nav__link" onClick={() => showMenu(false)}>
+                                        <Icon />
+                                        <span className="nav__tooltip">{label}</span>
+                                    </a>
+                                </li>
+                            ))}
                         </ul>
                     </div>
                 </nav>

@@ -1,46 +1,69 @@
-import React from 'react'
-import { RiFireLine, RiCupLine, RiGroupLine, RiTrophyLine } from 'react-icons/ri';
+import React, { useEffect, useRef } from 'react';
+import { RiFireLine, RiCupLine, RiTrophyLine, RiCodeSSlashLine, RiStarLine, RiGroupLine } from 'react-icons/ri';
+import { gsap } from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+
+gsap.registerPlugin(ScrollTrigger);
+
+const boxes = [
+    { icon: RiFireLine,        value: 1,    suffix: '+', label: 'Years Experience' },
+    { icon: RiCupLine,         value: 2,    suffix: '',  label: 'GitHub Projects' },
+    { icon: RiGroupLine,       value: 100,  suffix: '+', label: 'Students Trained (IoT)' },
+    { icon: RiTrophyLine,      value: null, suffix: '',  label: 'SIH Semi-Finalist',  display: 'SIH' },
+    { icon: RiStarLine,        value: null, suffix: '',  label: 'HackerRank Python',  display: '3★' },
+    { icon: RiCodeSSlashLine,  value: null, suffix: '',  label: 'B2B SaaS Product',   display: 'B2B' },
+];
 
 const AboutBox = () => {
+    const boxesRef = useRef([]);
+    const numsRef  = useRef([]);
+    const wrapperRef = useRef();
+
+    useEffect(() => {
+        gsap.fromTo(boxesRef.current,
+            { opacity: 0, y: 30, scale: 0.85 },
+            {
+                opacity: 1, y: 0, scale: 1,
+                duration: 0.5, stagger: 0.1, ease: 'back.out(1.7)',
+                scrollTrigger: { trigger: wrapperRef.current, start: 'top 85%' }
+            }
+        );
+
+        numsRef.current.forEach((el, i) => {
+            const box = boxes[i];
+            if (box.value === null || !el) return;
+            const obj = { val: 0 };
+            gsap.to(obj, {
+                val: box.value,
+                duration: 1.8,
+                ease: 'power2.out',
+                delay: i * 0.1,
+                scrollTrigger: { trigger: wrapperRef.current, start: 'top 85%' },
+                onUpdate() { el.textContent = Math.round(obj.val) + box.suffix; }
+            });
+        });
+    }, []);
+
     return (
-        <div className="about__boxes grid">
-            <div className="about__box">
-                <RiFireLine className='about__icon' />
-
-                <div>
-                    <h3 className="about__title">1+</h3>
-                    <span className="about__subtitle">Years of Experience</span>
+        <div ref={wrapperRef} className="about__boxes grid">
+            {boxes.map(({ icon: Icon, value, suffix, label, display }, i) => (
+                <div
+                    key={label}
+                    className="about__box"
+                    ref={el => boxesRef.current[i] = el}
+                    style={{ opacity: 0 }}
+                >
+                    <Icon className='about__icon' />
+                    <div>
+                        <h3 className="about__title" ref={el => numsRef.current[i] = el}>
+                            {display || (value !== null ? '0' + suffix : '')}
+                        </h3>
+                        <span className="about__subtitle">{label}</span>
+                    </div>
                 </div>
-            </div>
-
-            <div className="about__box">
-                <RiCupLine className='about__icon' />
-
-                <div>
-                    <h3 className="about__title">2</h3>
-                    <span className="about__subtitle">Github Projects</span>
-                </div>
-            </div>
-
-            <div className="about__box">
-                <RiGroupLine className='about__icon' />
-
-                <div>
-                    <h3 className="about__title">B2B</h3>
-                    <span className="about__subtitle">SaaS Product</span>
-                </div>
-            </div>
-
-            <div className="about__box">
-                <RiTrophyLine className='about__icon' />
-
-                <div>
-                    <h3 className="about__title">SIH</h3>
-                    <span className="about__subtitle">Semi-Finalist</span>
-                </div>
-            </div>
+            ))}
         </div>
-    )
-}
+    );
+};
 
-export default AboutBox
+export default AboutBox;

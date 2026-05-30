@@ -32,9 +32,68 @@
 
 .portfolio__card {
   position: relative;
-  overflow: hidden;
   border-radius: var(--border-radius);
   box-shadow: var(--shadow);
+  background-color: var(--container-color);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.portfolio__thumbnail {
+  position: relative;
+  overflow: hidden;
+}
+
+.portfolio__info {
+  padding: 1rem 1.25rem 0.5rem;
+  flex: 1;
+}
+
+.portfolio__description {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  opacity: 0.75;
+  margin-bottom: 0.5rem;
+}
+
+.portfolio__stack {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #6c6ce5;
+  opacity: 0.85;
+}
+
+.portfolio__actions {
+  padding: 0.75rem 1.25rem 1.25rem;
+  display: flex;
+  gap: 0.75rem;
+}
+
+.portfolio__action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  background: #6c6ce5;
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.portfolio__action-btn:hover {
+  background: #5252cc;
+  transform: translateY(-2px);
+}
+
+.portfolio__action-btn--private {
+  background: rgba(108,108,229,0.12);
+  color: var(--text-color);
+  cursor: default;
+  opacity: 0.6;
 }
 
 .portfolio__mask {

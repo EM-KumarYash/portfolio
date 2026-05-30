@@ -78,8 +78,10 @@ body {
 }
 
 main {
-  background-color: var(--body-color);
+  background-color: transparent;
   color: var(--text-color);
+  position: relative;
+  z-index: 1;
 }
 
 h1,
