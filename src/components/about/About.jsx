@@ -65,7 +65,7 @@ const About = () => {
                         <span className="about__badge-txt">CGPA</span>
                     </div>
                     <div className="about__badge about__badge--br">
-                        <span className="about__badge-num">B2B</span>
+                        <span className="about__badge-num">Health</span>
                         <span className="about__badge-txt">SaaS</span>
                     </div>
 
@@ -79,15 +79,15 @@ const About = () => {
                     <div className="about__info">
                         <p className="about__description">
                             Hello! I'm Yash, a Software Engineer based in India. I completed my B.Tech in Computer Science from Gandhi Institute of Engineering and Technology, Gunupur in 2025.<br /><br />
-                            I currently work at engineersmind on Revi — a B2B SaaS CRM platform — where I build production-grade backend systems. I've shipped features like a multi-step email campaign scheduling engine, audit trail system, and campaign condition engine, all in Node.js and TypeScript.<br /><br />
+                            I currently work at engineersmind on HealthBus — a healthcare benefits &amp; claims SaaS platform — where I designed and built the authentication system from scratch and an end-to-end eligibility/member data import pipeline. Previously, on Revi, a B2B SaaS CRM platform, I built a multi-step email campaign scheduling engine, an audit trail system, and a campaign condition engine, all in Node.js and TypeScript.<br /><br />
                             Here are a few technologies I've been working with recently:
                         </p>
                         <ul className="about__list">
                             <li>TypeScript</li>
                             <li>Node.js / Express.js</li>
                             <li>React</li>
-                            <li>PostgreSQL / Prisma ORM</li>
-                            <li>SendGrid API</li>
+                            <li>PostgreSQL / Sequelize &amp; Prisma ORM</li>
+                            <li>Redis / JWT &amp; JWE Auth</li>
                             <li>REST APIs</li>
                         </ul>
                         <button className="btn" onClick={downloadResume}>Download CV</button>

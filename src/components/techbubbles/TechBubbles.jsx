@@ -11,6 +11,7 @@ const techs = [
     { name: 'React',         color: '#61dafb', size: 'md' },
     { name: 'Express.js',    color: '#a0a0a0', size: 'md' },
     { name: 'PostgreSQL',    color: '#336791', size: 'lg' },
+    { name: 'Sequelize ORM', color: '#52b0e7', size: 'md' },
     { name: 'Prisma ORM',    color: '#0c344b', size: 'md' },
     { name: 'REST APIs',     color: '#6c6ce5', size: 'md' },
     { name: 'SendGrid',      color: '#1a82e2', size: 'sm' },
@@ -21,8 +22,10 @@ const techs = [
     { name: 'MySQL',         color: '#00758f', size: 'sm' },
     { name: 'Zod',           color: '#3068b7', size: 'sm' },
     { name: 'Handlebars',    color: '#f0772b', size: 'sm' },
-    { name: 'JWT Auth',      color: '#d63aff', size: 'sm' },
+    { name: 'JWT / JWE Auth', color: '#d63aff', size: 'sm' },
     { name: 'Cron Jobs',     color: '#9b59b6', size: 'sm' },
+    { name: 'Redis',         color: '#dc382d', size: 'sm' },
+    { name: 'AWS S3',        color: '#ff9900', size: 'sm' },
     { name: 'HTML / CSS',    color: '#e34f26', size: 'sm' },
 ];
 

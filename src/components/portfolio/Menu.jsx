@@ -1,10 +1,21 @@
 import Work1 from "../../assets/screenshot.png";
 import Work2 from "../../assets/blog-1.svg";
 import Work3 from "../../assets/blog-2.svg";
+import Work4 from "../../assets/blog-3.svg";
 
 const Menu = [
     {
         id: 1,
+        image: Work4,
+        title: "HealthBus — Healthcare Benefits SaaS",
+        stack: "Node.js · TypeScript · React · PostgreSQL · Sequelize · Redis",
+        description: "Healthcare benefits & claims SaaS platform. Built the authentication system from scratch (bcrypt, RS256 JWE, Redis-backed refresh rotation), an eligibility/member data import pipeline, and consortium account support.",
+        category: ["Frontend", "Backend"],
+        url: null,
+        repositoryUrl: null,
+    },
+    {
+        id: 2,
         image: Work1,
         title: "Alumni Association Platform",
         stack: "MongoDB · Express.js · React · Node.js",
@@ -14,7 +25,7 @@ const Menu = [
         repositoryUrl: "https://github.com/kumaryash-24/alumni-association-platform",
     },
     {
-        id: 2,
+        id: 3,
         image: Work2,
         title: "Object Detection System",
         stack: "Python · YOLOv8 · OpenCV",
@@ -24,7 +35,7 @@ const Menu = [
         repositoryUrl: "https://github.com/kumaryash-24/object-detection",
     },
     {
-        id: 3,
+        id: 4,
         image: Work3,
         title: "Revi — B2B SaaS CRM",
         stack: "Node.js · TypeScript · React · PostgreSQL · Prisma",

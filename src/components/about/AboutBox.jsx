@@ -11,7 +11,7 @@ const boxes = [
     { icon: RiGroupLine,       value: 100,  suffix: '+', label: 'Students Trained (IoT)' },
     { icon: RiTrophyLine,      value: null, suffix: '',  label: 'SIH Semi-Finalist',  display: 'SIH' },
     { icon: RiStarLine,        value: null, suffix: '',  label: 'HackerRank Python',  display: '3★' },
-    { icon: RiCodeSSlashLine,  value: null, suffix: '',  label: 'B2B SaaS Product',   display: 'B2B' },
+    { icon: RiCodeSSlashLine,  value: null, suffix: '',  label: 'Healthcare & B2B SaaS', display: 'SaaS' },
 ];
 
 const AboutBox = () => {
