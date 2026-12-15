@@ -7,11 +7,13 @@ const WorkExperience = [
         companyLinkedIn: "https://www.linkedin.com/company/engineersmind/posts/",
         yearsActive: "May 2026 - Present",
         information: [
-            "Designed and built HealthBus's own authentication system from scratch — bcrypt password hashing, RS256-signed JWE access/refresh tokens, and Redis-backed refresh-token rotation with replay protection — replacing the legacy Liferay JWE login flow.",
-            "Built an end-to-end eligibility and member data import pipeline supporting Excel/CSV uploads, plan-ID mapping, and duplicate-email/concurrent-transaction handling, paired with a React/TypeScript column-mapping upload UI.",
-            "Implemented consortium account support across the stack, including a gateway reverse-proxy route (http-proxy-middleware) for streaming org assets between microservices and the consortium quote/guest-request flow UI.",
-            "Identified and fixed a SQL injection vulnerability by parameterizing a raw Sequelize.literal search query in a production search endpoint.",
-            "Migrated legacy Liferay-backed endpoints (subscription plans, service-org APIs) to native PostgreSQL/Sequelize services and set up CI test-coverage gates with Jest and Vitest across backend and frontend services.",
+            "Shipped 180+ merged pull requests across the platform's Node.js microservices, React frontend and shared data-model package, owning features end to end: schema and migrations, APIs, UI, tests and CI.",
+            "Designed and built the authentication system from scratch, then hardened it: bcrypt hashing, signed-then-encrypted tokens, HttpOnly-cookie refresh sessions, atomic refresh rotation with reuse detection and a session-age cap, sign-out-everywhere on password change, per-account login lockout, and step-up re-authentication for sensitive account changes.",
+            "Led the remediation side of two security audits on a multi-tenant healthcare system: closed a dozen-plus cross-organisation data-access paths, blocked admin account takeover, removed credential and PHI over-exposure from API responses, enforced server-side purchase eligibility, and fixed a SQL injection in production search.",
+            "Built the Group Data Intake product for employer plan renewals end to end: upload APIs gated on malware scanning, AI-based document classification and data extraction with confidence-based auto-accept, census validation, an activity audit trail, and the React review UI.",
+            "Migrated legacy Liferay-backed endpoints to native PostgreSQL/Sequelize services, and improved performance and reliability: gateway preflight caching and compression, one cached endpoint replacing several dashboard calls, non-blocking CSS and route prefetching, Redis command timeouts with SCAN-based session cleanup, and row-level locking for concurrent admin actions.",
+            "Built the Client Admin portal in React 19 and TypeScript (onboarding, eligibility imports, KPI dashboards, administrator management and the consortium quote flow), responsive down to phone width.",
+            "Kept the supply chain and pipeline healthy: fixed Dependabot and Trivy CVEs across three repositories, added coverage gates with Jest and Vitest, and moved CI to self-hosted EKS spot runners.",
         ],
     },
     {

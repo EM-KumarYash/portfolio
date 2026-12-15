@@ -16,7 +16,7 @@
 
 ## About
 
-Associate Software Engineer at engineersmind, building production-grade backend systems on Revi — a B2B SaaS CRM platform — using Node.js, TypeScript, PostgreSQL and React.
+Associate Software Engineer at engineersmind. On HealthBus, a multi-tenant healthcare benefits & claims SaaS, I've merged 180+ pull requests across its Node.js microservices, React frontend and data-model package: authentication built from scratch, security-audit remediation, and the Group Data Intake product with AI document classification. Before that I built campaign scheduling, audit and condition engines on Revi, a B2B SaaS CRM, with Node.js, TypeScript, PostgreSQL and React.
 
 ## Features
 

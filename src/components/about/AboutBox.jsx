@@ -6,8 +6,8 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 gsap.registerPlugin(ScrollTrigger);
 
 const boxes = [
-    { icon: RiFireLine,        value: 1,    suffix: '+', label: 'Years Experience' },
-    { icon: RiCupLine,         value: 2,    suffix: '',  label: 'GitHub Projects' },
+    { icon: RiFireLine,        value: null, suffix: '',  label: 'Years Experience', display: '1.5+' },
+    { icon: RiCupLine,         value: 180,  suffix: '+', label: 'Production PRs Merged' },
     { icon: RiGroupLine,       value: 100,  suffix: '+', label: 'Students Trained (IoT)' },
     { icon: RiTrophyLine,      value: null, suffix: '',  label: 'SIH Semi-Finalist',  display: 'SIH' },
     { icon: RiStarLine,        value: null, suffix: '',  label: 'HackerRank Python',  display: '3★' },

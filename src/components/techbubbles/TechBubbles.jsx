@@ -24,8 +24,15 @@ const techs = [
     { name: 'Handlebars',    color: '#f0772b', size: 'sm' },
     { name: 'JWT / JWE Auth', color: '#d63aff', size: 'sm' },
     { name: 'Cron Jobs',     color: '#9b59b6', size: 'sm' },
-    { name: 'Redis',         color: '#dc382d', size: 'sm' },
-    { name: 'AWS S3',        color: '#ff9900', size: 'sm' },
+    { name: 'Redis',         color: '#dc382d', size: 'md' },
+    { name: 'AWS (S3 · SQS · EC2)', color: '#ff9900', size: 'md' },
+    { name: 'Docker',        color: '#2496ed', size: 'sm' },
+    { name: 'GitHub Actions', color: '#2088ff', size: 'sm' },
+    { name: 'Microservices', color: '#00b894', size: 'md' },
+    { name: 'App Security',  color: '#e17055', size: 'md' },
+    { name: 'Jest / Vitest', color: '#99425b', size: 'sm' },
+    { name: 'React Query',   color: '#ff4154', size: 'sm' },
+    { name: 'Joi',           color: '#0080ff', size: 'sm' },
     { name: 'HTML / CSS',    color: '#e34f26', size: 'sm' },
 ];
 

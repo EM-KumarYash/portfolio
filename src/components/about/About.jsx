@@ -53,8 +53,8 @@ const About = () => {
 
                     {/* Floating badges — all 4 corners */}
                     <div className="about__badge about__badge--tl">
-                        <span className="about__badge-num">1+</span>
-                        <span className="about__badge-txt">Year Exp</span>
+                        <span className="about__badge-num">1.5+</span>
+                        <span className="about__badge-txt">Years Exp</span>
                     </div>
                     <div className="about__badge about__badge--tr">
                         <span className="about__badge-icon">⚡</span>
@@ -79,7 +79,7 @@ const About = () => {
                     <div className="about__info">
                         <p className="about__description">
                             Hello! I'm Yash, a Software Engineer based in India. I completed my B.Tech in Computer Science from Gandhi Institute of Engineering and Technology, Gunupur in 2025.<br /><br />
-                            I currently work at engineersmind on HealthBus — a healthcare benefits &amp; claims SaaS platform — where I designed and built the authentication system from scratch and an end-to-end eligibility/member data import pipeline. Previously, on Revi, a B2B SaaS CRM platform, I built a multi-step email campaign scheduling engine, an audit trail system, and a campaign condition engine, all in Node.js and TypeScript.<br /><br />
+                            I currently work at engineersmind on HealthBus, a multi-tenant healthcare benefits &amp; claims SaaS platform, where I've merged 180+ pull requests across its microservices, React frontend and data-model package. I built its authentication system from scratch, led the fixes from two security audits, and delivered the Group Data Intake product end to end, including AI-based document classification. Previously, on Revi, a B2B SaaS CRM platform, I built a multi-step email campaign scheduling engine, an audit trail system and a campaign condition engine in Node.js and TypeScript.<br /><br />
                             Here are a few technologies I've been working with recently:
                         </p>
                         <ul className="about__list">
@@ -88,7 +88,9 @@ const About = () => {
                             <li>React</li>
                             <li>PostgreSQL / Sequelize &amp; Prisma ORM</li>
                             <li>Redis / JWT &amp; JWE Auth</li>
-                            <li>REST APIs</li>
+                            <li>REST APIs &amp; Microservices</li>
+                            <li>AWS / Docker / GitHub Actions</li>
+                            <li>Application Security (OWASP)</li>
                         </ul>
                         <button className="btn" onClick={downloadResume}>Download CV</button>
                         <TechBubbles />

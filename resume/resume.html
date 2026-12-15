@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<!--
+  Source for src/assets/resume.pdf (the "Download CV" file on the site).
+  Edit this file, then regenerate the PDF (see resume/README.md).
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Kumar Yash — Resume</title>
+  <style>
+    @page { size: A4; margin: 8mm 11mm; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Times New Roman", Times, serif;
+      font-size: 9.3pt;
+      line-height: 1.24;
+      color: #000;
+    }
+    a { color: #000; }
+    header { text-align: center; margin-bottom: 2pt; }
+    h1 { font-size: 17pt; font-weight: bold; letter-spacing: 0.2pt; }
+    .contact { font-size: 9.3pt; }
+    .contact span + span::before { content: " | "; }
+    h2 {
+      font-size: 9.8pt;
+      font-weight: bold;
+      text-transform: uppercase;
+      border-bottom: 1.1px solid #000;
+      margin: 4pt 0 2pt;
+      padding-bottom: 0.3pt;
+    }
+    .row { display: flex; justify-content: space-between; align-items: baseline; }
+    .role { font-weight: bold; }
+    .org { font-style: italic; }
+    .entry { margin-bottom: 2.5pt; }
+    .sub { font-weight: bold; }
+    ul { padding-left: 12pt; }
+    li { margin-bottom: 0.4pt; }
+    p.summary { text-align: justify; }
+    table.skills { border-collapse: collapse; width: 100%; }
+    table.skills td { vertical-align: top; padding: 0.5pt 0; }
+    table.skills td:first-child { font-weight: bold; width: 78pt; padding-left: 3pt; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Kumar Yash</h1>
+    <div class="contact">
+      <span>+91 7970333532</span><span><a href="mailto:kumaryash24042002@gmail.com">kumaryash24042002@gmail.com</a></span><span><a href="https://www.linkedin.com/in/kumar-yash-592973227">LinkedIn</a></span><span><a href="https://github.com/kumaryash-24">GitHub</a></span><span><a href="https://kumaryash.vercel.app">Portfolio</a></span>
+    </div>
+  </header>
+
+  <h2>Summary</h2>
+  <p class="summary">
+    Software Engineer building production systems for a multi-tenant healthcare SaaS and a B2B CRM, with 180+ merged pull
+    requests across Node.js microservices, a React/TypeScript frontend and a shared PostgreSQL data-model package. Designed and
+    built an authentication system from scratch, led the fixes from two security audits, and delivered an AI-assisted document
+    intake product end to end, from schema design and migrations through APIs, UI, tests and CI.
+  </p>
+
+  <h2>Experience</h2>
+
+  <div class="entry">
+    <div class="row"><span class="role">Associate Software Engineer</span><span>May 2026 – Present</span></div>
+    <div class="org">engineersmind — HealthBus (Healthcare Benefits &amp; Claims SaaS Platform)</div>
+    <ul>
+      <li>Shipped 180+ merged pull requests across Node.js microservices, a React frontend and a shared data-model package, owning features end to end: schema, migrations, APIs, UI, tests and CI.</li>
+      <li>Built the authentication system from scratch and hardened it: bcrypt, signed-then-encrypted tokens, HttpOnly-cookie refresh sessions, atomic rotation with reuse detection, sign-out-everywhere, login lockout and step-up re-authentication.</li>
+      <li>Led the fixes from two security audits: closed a dozen-plus cross-organisation data-access paths, blocked admin account takeover, removed PHI and credential over-exposure from APIs, and fixed a SQL injection in production search.</li>
+      <li>Built the Group Data Intake product end to end: malware-scan-gated uploads, AI document classification and extraction with confidence-based auto-accept, census validation, audit trail and React review UI.</li>
+      <li>Migrated Liferay-backed endpoints to PostgreSQL/Sequelize; improved performance and reliability with gateway caching and compression, a cached dashboard endpoint, faster first paint, Redis timeouts and row-level locking.</li>
+      <li>Built the Client Admin portal in React 19 and TypeScript (onboarding, eligibility imports, KPI dashboards, admin management, consortium quotes), responsive down to phone width.</li>
+      <li>Fixed Dependabot and Trivy CVEs across three repositories, added Jest/Vitest coverage gates, and moved CI to self-hosted EKS spot runners.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="row"><span class="role">Associate Software Engineer</span><span>Jan 2026 – Apr 2026</span></div>
+    <div class="org">engineersmind — Revi (B2B SaaS CRM Platform)</div>
+    <ul>
+      <li>Designed and built a multi-step email campaign scheduling engine (Node.js, SendGrid) with a 5-minute cron pipeline tracking every email from PENDING to DELIVERED, BOUNCED or DEFERRED.</li>
+      <li>Built a rule-based entry/exit condition engine for campaigns using Zod and Prisma, enabling automatic customer enrollment and removal.</li>
+      <li>Built an admin audit trail with full actor attribution across campaign configuration changes for compliance visibility.</li>
+      <li>Fixed Outlook-specific HTML email rendering while adding Handlebars templating, and built the product configuration UI in React and TypeScript.</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="row"><span class="role">Trainee Software Engineer</span><span>Jun 2025 – Dec 2025</span></div>
+    <div class="org">engineersmind — Revi (B2B SaaS CRM Platform)</div>
+    <ul>
+      <li>Led account onboarding end to end (multi-step setup flows, configuration APIs, seed data for new accounts) and refactored the legacy onboarding service layer to remove redundant database calls.</li>
+    </ul>
+  </div>
+
+  <h2>Technical Skills</h2>
+  <table class="skills">
+    <tr><td>Languages</td><td>TypeScript, JavaScript, Python, SQL, HTML, CSS</td></tr>
+    <tr><td>Backend</td><td>Node.js, Express.js, REST APIs, Microservices &amp; API Gateway, Cron Jobs, Zod &amp; Joi, SendGrid, Handlebars</td></tr>
+    <tr><td>Frontend</td><td>React 19, TypeScript, Redux, TanStack React Query, Formik, Vite</td></tr>
+    <tr><td>Database</td><td>PostgreSQL, Sequelize, Prisma, MySQL, Redis, Schema Design &amp; Migrations</td></tr>
+    <tr><td>Cloud &amp; DevOps</td><td>AWS (S3, SQS, EC2, Secrets Manager), Docker, GitHub Actions CI/CD, Dependabot, Trivy</td></tr>
+    <tr><td>Security</td><td>Auth &amp; Session Design (JWT/JWE, HttpOnly cookies), Multi-tenant Access Control, OWASP, PHI Protection</td></tr>
+    <tr><td>Tools</td><td>Git, GitHub, Jira, Confluence, Jest, Vitest, Playwright, VS Code</td></tr>
+  </table>
+
+  <h2>Education</h2>
+  <div class="entry">
+    <div class="row"><span class="role">Gandhi Institute of Engineering and Technology Gunupur</span><span>Aug 2021 – May 2025</span></div>
+    <div class="org">Bachelor of Technology — Computer Science and Engineering</div>
+    <div>CGPA: 7.5 &nbsp;|&nbsp; Rayagada, Odisha</div>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="entry">
+    <div class="row"><span class="role">Alumni Association Platform &nbsp;|&nbsp; MERN Stack</span><a href="https://github.com/kumaryash-24/alumni-association-platform">GitHub Link</a></div>
+    <ul><li>Built a full-stack alumni networking platform with a secure donation portal, job board, event management and real-time communication using MongoDB, Express.js, React.js and Node.js.</li></ul>
+  </div>
+  <div class="entry">
+    <div class="row"><span class="role">Object Detection System &nbsp;|&nbsp; Python, YOLOv8</span><a href="https://github.com/kumaryash-24/object-detection">GitHub Link</a></div>
+    <ul><li>Real-time object detection for images, video and live feeds using YOLOv8 and OpenCV for frame-by-frame processing.</li></ul>
+  </div>
+
+  <h2>Achievements</h2>
+  <ul>
+    <li>Semi-Finalist — Smart India Hackathon (SIH)</li>
+    <li>HackerRank — 3-star rating in Python</li>
+    <li>Trained 100+ students in IoT development as a member of the Android &amp; IoT Club (2022–24), GIETU</li>
+    <li>Organized the Cultural Fest at SHRUJAN 2.0, GIETU, hosting events like Master Blind Coding</li>
+  </ul>
+</body>
+</html>
