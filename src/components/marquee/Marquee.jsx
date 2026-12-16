@@ -4,7 +4,8 @@ import './Marquee.css';
 const items = [
     'BACKEND DEVELOPER', 'NODE.JS', 'TYPESCRIPT', 'EXPRESS.JS',
     'POSTGRESQL', 'PRISMA ORM', 'REST APIs', 'REACT', 'SENDGRID',
-    'SOFTWARE ENGINEER', 'CRON JOBS', 'AUDIT TRAIL', 'B2B SaaS',
+    'SOFTWARE ENGINEER', 'MICROSERVICES', 'AWS', 'DOCKER', 'REDIS',
+    'APP SECURITY', 'CRON JOBS', 'AUDIT TRAIL', 'B2B SaaS',
 ];
 
 const Marquee = () => {

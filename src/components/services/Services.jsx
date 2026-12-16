@@ -13,13 +13,13 @@ const data = [
         id: 1,
         image: Image1,
         title: "Backend Development",
-        description: "Building production-grade REST APIs, cron-based scheduling systems, and service layers using Node.js, TypeScript, and Express.js",
+        description: "Building production-grade REST APIs and microservices with Node.js, TypeScript and Express.js: secure authentication, background jobs, AWS (S3, SQS) and Docker, shipped through GitHub Actions CI",
     },
     {
         id: 2,
         image: Image2,
         title: "Database Design",
-        description: "Designing efficient schemas, writing optimized queries, and managing migrations using PostgreSQL and Prisma ORM",
+        description: "Designing efficient schemas, writing optimized queries, and managing migrations using PostgreSQL with Sequelize and Prisma ORM, plus Redis for caching and sessions",
     },
     {
         id: 3,

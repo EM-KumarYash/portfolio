@@ -5,7 +5,8 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import {
     SiTypescript, SiNodedotjs, SiReact, SiExpress,
     SiPostgresql, SiPrisma, SiGit, SiJavascript,
-    SiPython, SiRedux, SiMysql,
+    SiPython, SiRedux,
+    SiAmazonaws, SiDocker, SiRedis, SiSequelize, SiGithubactions,
 } from 'react-icons/si';
 import {
     RiCodeSSlashLine, RiMailSendLine,
@@ -25,7 +26,7 @@ const rows = [
         { icon: SiExpress,         name: 'Express.js',   color: '#666',    shadow: '#333' },
         { icon: SiPostgresql,      name: 'PostgreSQL',   color: '#2d6a9f', shadow: '#163d5e' },
         { icon: SiPrisma,          name: 'Prisma ORM',   color: '#2d6e6e', shadow: '#163a3a' },
-        { icon: SiMysql,           name: 'MySQL',        color: '#00758f', shadow: '#004a5a' },
+        { icon: SiSequelize,       name: 'Sequelize',    color: '#2b7fb8', shadow: '#164a6e' },
     ],
     [
         { icon: RiCodeSSlashLine,  name: 'REST APIs',    color: '#6c3fc5', shadow: '#3f1a82' },
@@ -38,6 +39,12 @@ const rows = [
         { icon: RiShieldCheckLine, name: 'Zod',          color: '#3068b7', shadow: '#1a3d82' },
         { icon: RiLockPasswordLine,name: 'JWT Auth',     color: '#d63aff', shadow: '#8a1aaa' },
         { icon: RiTimerLine,       name: 'Cron Jobs',    color: '#9b59b6', shadow: '#5e2d82' },
+    ],
+    [
+        { icon: SiAmazonaws,       name: 'AWS',          color: '#c77700', shadow: '#7a4900' },
+        { icon: SiDocker,          name: 'Docker',       color: '#1d7fd1', shadow: '#0f4a7d' },
+        { icon: SiRedis,           name: 'Redis',        color: '#c0302a', shadow: '#741a16' },
+        { icon: SiGithubactions,   name: 'GitHub Actions', color: '#2a6fd6', shadow: '#143f80' },
     ],
 ];
 
@@ -96,7 +103,7 @@ const TechKeyboard = () => {
                             style={{ marginLeft: `${rowIdx * 20}px` }}
                         >
                             {row.map((key, keyIdx) => {
-                                const globalIdx = rowIdx * 4 + keyIdx;
+                                const globalIdx = rows.slice(0, rowIdx).reduce((n, r) => n + r.length, 0) + keyIdx;
                                 return (
                                     <div
                                         key={key.name}
