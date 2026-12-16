@@ -9,7 +9,7 @@ const Menu = [
         image: Work4,
         title: "HealthBus — Healthcare Benefits SaaS",
         stack: "Node.js · Express · React 19 · TypeScript · PostgreSQL · Sequelize · Redis · AWS · Docker",
-        description: "Multi-tenant healthcare benefits & claims SaaS (microservices + React). 180+ merged PRs: authentication built from scratch (signed+encrypted tokens, HttpOnly-cookie sessions, rotation with reuse detection), security-audit remediation (tenant isolation, account-takeover prevention, PHI protection), and the Group Data Intake product with AI document classification.",
+        description: "Multi-tenant healthcare benefits & claims SaaS (microservices + React). 180+ merged PRs: authentication built from scratch (signed+encrypted tokens, HttpOnly-cookie sessions, rotation with reuse detection), 20+ security fixes (tenant isolation, account-takeover prevention, PHI protection), and the Group Data Intake product with AI document classification.",
         category: ["Frontend", "Backend"],
         url: null,
         repositoryUrl: null,
@@ -32,7 +32,7 @@ const Menu = [
         description: "Real-time object detection for images, video, and live feeds using YOLOv8 with frame-by-frame OpenCV processing pipeline.",
         category: ["Backend"],
         url: null,
-        repositoryUrl: "https://github.com/kumaryash-24/object-detection",
+        repositoryUrl: "https://github.com/kumaryash-24/object_Detection",
     },
     {
         id: 4,

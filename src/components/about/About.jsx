@@ -79,7 +79,7 @@ const About = () => {
                     <div className="about__info">
                         <p className="about__description">
                             Hello! I'm Yash, a Software Engineer based in India. I completed my B.Tech in Computer Science from Gandhi Institute of Engineering and Technology, Gunupur in 2025.<br /><br />
-                            I currently work at engineersmind on HealthBus, a multi-tenant healthcare benefits &amp; claims SaaS platform, where I've merged 180+ pull requests across its microservices, React frontend and data-model package. I built its authentication system from scratch, led the fixes from two security audits, and delivered the Group Data Intake product end to end, including AI-based document classification. Previously, on Revi, a B2B SaaS CRM platform, I built a multi-step email campaign scheduling engine, an audit trail system and a campaign condition engine in Node.js and TypeScript.<br /><br />
+                            I currently work at engineersmind on HealthBus, a multi-tenant healthcare benefits &amp; claims SaaS platform, where I've merged 180+ pull requests across its microservices, React frontend and data-model package. I built its authentication system from scratch, shipped 20+ security fixes, and delivered the Group Data Intake product end to end, including AI-based document classification. Previously, on Revi, a B2B SaaS CRM platform, I built a multi-step email campaign scheduling engine, an audit trail system and a campaign condition engine in Node.js and TypeScript.<br /><br />
                             Here are a few technologies I've been working with recently:
                         </p>
                         <ul className="about__list">
